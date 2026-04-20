@@ -16,6 +16,8 @@ This project analyzes retail sales data using Tableau and provides insights into
 
 ## 📷 Dashboard Output
 
+## 📷 Dashboard Output
+
 ![Dashboard](dashboard.png)
 
 ## 📊 Key Insights
